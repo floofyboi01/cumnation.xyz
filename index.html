@@ -1,79 +1,202 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Triston Is Kevin</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-        }
-        header {
-            background: #333;
-            color: white;
-            padding: 1rem;
-            text-align: center;
-        }
-        nav {
-            background: #555;
-            padding: 0.5rem;
-            text-align: center;
-        }
-        nav a {
-            color: white;
-            margin: 0 10px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        .container {
-            padding: 2rem;
-        }
-        footer {
-            background: #333;
-            color: white;
-            text-align: center;
-            padding: 1rem;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>~*~ Linkzz ~*~</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #050510;
+      background-image: 
+        radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 3px),
+        radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 2px),
+        radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 3px);
+      background-size: 550px 550px, 350px 350px, 250px 250px;
+      background-position: 0 0, 40px 60px, 130px 270px;
+      color: #00ffcc;
+      font-family: "Comic Sans MS", "Courier New", Courier, monospace;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Click to Enter Overlay */
+    #splash {
+      position: fixed;
+      inset: 0;
+      background: #000000;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    #splash h2 {
+      font-size: 2rem;
+      color: #ff00ff;
+      text-shadow: 2px 2px #00ffff;
+      animation: blink 1s steps(2, start) infinite;
+    }
+
+    #splash p {
+      margin-top: 12px;
+      color: #aaaaaa;
+      font-size: 0.9rem;
+    }
+
+    @keyframes blink {
+      to { visibility: hidden; }
+    }
+
+    /* Main Content Box */
+    .container {
+      border: 4px ridge #ff00ff;
+      background: rgba(10, 10, 30, 0.85);
+      padding: 30px 40px;
+      box-shadow: 0 0 25px #ff00ff, inset 0 0 15px #00ffff;
+      max-width: 90%;
+      width: 480px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, #ff0000, #ffff00, #00ff00, #00ffff, #ff00ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+      margin-bottom: 10px;
+      letter-spacing: 3px;
+    }
+
+    .marquee-wrap {
+      width: 100%;
+      overflow: hidden;
+      background: #000;
+      border: 2px inset #00ffff;
+      padding: 4px 0;
+      margin-bottom: 20px;
+    }
+
+    .marquee-text {
+      display: inline-block;
+      white-space: nowrap;
+      color: #ffff00;
+      font-size: 0.95rem;
+      animation: scroll 10s linear infinite;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .maxwell-box img {
+      max-width: 260px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.4));
+    }
+
+    .controls {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    button {
+      background: #c0c0c0;
+      color: #000;
+      border-top: 2px solid #ffffff;
+      border-left: 2px solid #ffffff;
+      border-right: 2px solid #404040;
+      border-bottom: 2px solid #404040;
+      padding: 6px 14px;
+      font-family: "Courier New", Courier, monospace;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:active {
+      border-top: 2px solid #404040;
+      border-left: 2px solid #404040;
+      border-right: 2px solid #ffffff;
+      border-bottom: 2px solid #ffffff;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 0.75rem;
+      color: #ff66ff;
+    }
+  </style>
 </head>
 <body>
 
-<header>
-    <h1>Dogfood's Art Site :3</h1>
-    <p>Check Back Soon for some baller ahh art! :3</p>
-</header>
+  <!-- Splash Screen to Unlock Audio -->
+  <div id="splash" onclick="enterSite()">
+    <h2>[ CLICK TO ENTER ]</h2>
+    <p>~ maxwell awaits ~</p>
+  </div>
 
-<nav>
-    <a href="index.html">Home</a>
-    <a href="art.html">Art</a>
-    <a href="contact.html">Contact</a>
-</nav>
+  <!-- Main Page -->
+  <div class="container">
+    <h1>LINKZZ</h1>
+    
+    <div class="marquee-wrap">
+      <div class="marquee-text">★ WELCOME TO THE LINKZZ ZONE ★ SPINNING MAXWELL 24/7 ★</div>
+    </div>
 
-<div class="container">
-    <h2>Welcome!</h2>
-    <p>Take a look at some art on the "Art" tab, or say hello to the site admin (not Dogfood) on the "Contact" tab!</p>
+    <div class="maxwell-box">
+      <img src="maxwell.gif" alt="Maxwell the Cat">
+    </div>
 
-    <button onclick="showMessage()">Click Me</button>
-    <p id="message"></p>
-</div>
+    <div class="controls">
+      <button id="muteBtn" onclick="toggleAudio()">🔊 MUTE</button>
+    </div>
 
-<footer>
-    <p>© 2026 cumnation.xyz</p>
-</footer>
+    <div class="footer">
+      Best viewed in 800x600 • Made for Linkzz
+    </div>
+  </div>
 
-<script>
-    function showMessage() {
-        document.getElementById("message").textContent = "Good Boy";
+  <!-- Background Audio -->
+  <audio id="bgMusic" src="song.mp3" loop></audio>
+
+  <script>
+    const splash = document.getElementById('splash');
+    const audio = document.getElementById('bgMusic');
+    const muteBtn = document.getElementById('muteBtn');
+
+    function enterSite() {
+      splash.style.display = 'none';
+      audio.volume = 0.6;
+      audio.play().catch(err => console.log("Audio playback failed:", err));
     }
-</script>
+
+    function toggleAudio() {
+      if (audio.muted) {
+        audio.muted = false;
+        muteBtn.textContent = '🔊 MUTE';
+      } else {
+        audio.muted = true;
+        muteBtn.textContent = '🔇 UNMUTE';
+      }
+    }
+  </script>
 
 </body>
 </html>
