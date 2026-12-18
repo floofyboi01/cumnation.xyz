@@ -157,7 +157,7 @@
     <h1>LINKZZ</h1>
     
     <div class="marquee-wrap">
-      <div class="marquee-text">★ WELCOME TO THE LINKZZ ZONE ★ SPINNING MAXWELL 24/7 ★</div>
+      <div class="marquee-text">★ WELCOME TO THE LINKZZ ZONE ★</div>
     </div>
 
     <div class="maxwell-box">
@@ -165,11 +165,11 @@
     </div>
 
     <div class="controls">
-      <button id="muteBtn" onclick="toggleAudio()">🔊 MUTE</button>
+      <button id="muteBtn" onclick="toggleAudio()">MUTE</button>
     </div>
 
     <div class="footer">
-      Best viewed in 800x600 • Made for Linkzz
+      Best viewed on mobile • Made for Linkzz
     </div>
   </div>
 
@@ -190,10 +190,10 @@
     function toggleAudio() {
       if (audio.muted) {
         audio.muted = false;
-        muteBtn.textContent = '🔊 MUTE';
+        muteBtn.textContent = 'MUTE';
       } else {
         audio.muted = true;
-        muteBtn.textContent = '🔇 UNMUTE';
+        muteBtn.textContent = 'UNMUTE';
       }
     }
   </script>
